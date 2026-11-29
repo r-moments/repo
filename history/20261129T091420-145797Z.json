@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "source": "github-releases",
+  "collected_at": "2026-11-29T09:14:20.145797+00:00",
+  "repository_commit": "870ef673f4f4c6361d326076b3c5fdddf8f0948e",
+  "applications": 1,
+  "versions": 1,
+  "total_downloads": 4,
+  "complete": true,
+  "pending": [],
+  "assets": [
+    {
+      "package": "ru.r-moments.pocket-ipad",
+      "name": "Pocket - iPad",
+      "version": "3.76.34-3",
+      "tag": "ru.r-moments.pocket-ipad-3.76.34-3",
+      "asset_id": 807600621,
+      "sha256": "6b1b35454c6831bbbb8a4da0f3151f85b24d487d4cfc3c635de105355293d581",
+      "downloads": 4,
+      "download_url": "https://github.com/r-moments/repo/releases/download/ru.r-moments.pocket-ipad-3.76.34-3/ru.r-moments.pocket_3.76.34-3-ipad.deb"
+    }
+  ]
+}
