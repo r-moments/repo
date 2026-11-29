@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "package": "ru.r-moments.keyring",
+  "version": "1.0.0",
+  "fingerprint": "CADB8B9D2975767240CC6158959CAA0EF0BB138F",
+  "files": [
+    {
+      "name": "ru.r-moments.keyring_1.0.0_iphoneos-arm.deb",
+      "size": 1738,
+      "sha256": "c1d674500e08941d655a3aa0434053faff9f1dbf30095c5cc090003944f42d82"
+    },
+    {
+      "name": "r-moments-repository.gpg",
+      "size": 896,
+      "sha256": "f9f2c1c2bcf379a1e981ff4796fcca0914b9ec3ec63ef27fa911f5c27cfa6712"
+    }
+  ]
+}
