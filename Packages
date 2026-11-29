@@ -18,3 +18,24 @@ Name: Pocket - iPad
 Depiction: https://r-moments.github.io/repo/depictions/ru.r-moments.pocket-ipad/index.html
 Icon: https://r-moments.github.io/repo/depictions/ru.r-moments.pocket-ipad/Icon.png
 
+Package: ru.r-moments.uwalls
+Version: 2.0.1
+Architecture: iphoneos-arm
+Maintainer: r.moments
+Installed-Size: 812
+Depends: firmware (>= 7.0)
+Conflicts: com.wallpaperscraft.iphone5s
+Replaces: com.wallpaperscraft.iphone5s
+Filename: debs/ru.r-moments.uwalls_2.0.1-iphone.deb
+Size: 307922
+MD5sum: 1aab9e8ac393d6e3f68e47269314b050
+SHA1: 773cab494237d77bddf1cf2384729f76231fc168
+SHA256: 7096c3c94f496836c87a333a209a6319252007fb43bddf99de6664004441bd83
+Section: Applications
+Priority: optional
+Description: UWalls - просмотр и скачивание обоев.
+Author: r.moments
+Name: UWalls
+Depiction: https://r-moments.github.io/repo/depictions/ru.r-moments.uwalls/index.html
+Icon: https://r-moments.github.io/repo/depictions/ru.r-moments.uwalls/Icon.png
+

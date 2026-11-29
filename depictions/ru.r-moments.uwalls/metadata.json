@@ -1,0 +1,65 @@
+{
+  "id": "ru.r-moments.uwalls",
+  "name": "UWalls",
+  "version": "2.0.1",
+  "architecture": "iphoneos-arm",
+  "size": "0.3 MiB",
+  "device": "iPhone",
+  "firmware": "iOS 7.0 - 10.3.4",
+  "subtitle_ru": "Каталог обоев для классических версий iOS",
+  "subtitle_en": "Wallpaper catalog for classic iOS",
+  "description_ru": "UWalls — нативное приложение для просмотра и скачивания обоев на iPhone с классическими версиями iOS. Большой каталог изображений, удобная навигация по категориям, автоматический подбор разрешения под экран устройства, случайные обои, избранное и сохранение изображений в фотогалерею. Приложение поддерживает четыре темы оформления: светлую и тёмную в стиле iOS 6, светлую и тёмную в стиле iOS 10. Встроенная диагностика позволяет проверить подключение к серверу и загрузку изображений. Целевая совместимость: iOS 7.0–10.3.4, ARMv7 и ARM64. Протестировано на iPhone 5s с iOS 10.3.3. Разработчик: r.moments.",
+  "description_en": "UWalls is a native wallpaper browsing and downloading application for iPhone running classic versions of iOS. Explore a large wallpaper catalog, browse categories, automatically select the appropriate screen resolution, discover random wallpapers, manage favorites and save images to your photo library. The application features four interface themes: classic iOS 6 Light and Dark, and iOS 10 Light and Dark. Built-in diagnostics allow you to check server connectivity and image loading. Target compatibility: iOS 7.0-10.3.4, ARMv7 and ARM64. Tested on iPhone 5s running iOS 10.3.3. Developer: r.moments.",
+  "screenshots": [
+    {
+      "file": "Screenshot-01.jpg",
+      "thumb": "Screenshot-01-thumb.jpg",
+      "ru": "Каталог обоев",
+      "en": "Wallpaper Catalog"
+    },
+    {
+      "file": "Screenshot-02.jpg",
+      "thumb": "Screenshot-02-thumb.jpg",
+      "ru": "Категории",
+      "en": "Categories"
+    },
+    {
+      "file": "Screenshot-03.jpg",
+      "thumb": "Screenshot-03-thumb.jpg",
+      "ru": "Просмотр обоев",
+      "en": "Wallpaper Preview"
+    },
+    {
+      "file": "Screenshot-04.jpg",
+      "thumb": "Screenshot-04-thumb.jpg",
+      "ru": "Избранное",
+      "en": "Favorites"
+    },
+    {
+      "file": "Screenshot-05.jpg",
+      "thumb": "Screenshot-05-thumb.jpg",
+      "ru": "Светлая тема",
+      "en": "Light Theme"
+    },
+    {
+      "file": "Screenshot-06.jpg",
+      "thumb": "Screenshot-06-thumb.jpg",
+      "ru": "Тёмная тема",
+      "en": "Dark Theme"
+    },
+    {
+      "file": "Screenshot-07.jpg",
+      "thumb": "Screenshot-07-thumb.jpg",
+      "ru": "Диагностика подключения",
+      "en": "Connection Diagnostics"
+    }
+  ],
+  "history": [
+    {
+      "version": "2.0.1",
+      "date": "29.11.2026",
+      "ru": "Первый публичный выпуск UWalls 2.0.1. Поддержка ARMv7 и ARM64, четыре темы оформления в стиле iOS 6 и iOS 10, обновлённая иконка и экран запуска, адаптация обоев под разрешение экрана, избранное, случайные обои, сохранение изображений и встроенная диагностика подключения.",
+      "en": "First public release of UWalls 2.0.1. ARMv7 and ARM64 support, four iOS 6 and iOS 10 interface themes, redesigned app icon and launch screen, automatic wallpaper resolution selection, favorites, random wallpapers, image saving and built-in connection diagnostics."
+    }
+  ]
+}
