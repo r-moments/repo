@@ -1,11 +1,13 @@
 {
   "schema_version": 1,
   "source": "github-releases",
-  "collected_at": "2026-11-29T08:14:22.993518+00:00",
-  "repository_commit": "b06c08adedc4b4d3ae72f92ec2a648be9633e2bd",
+  "collected_at": "2026-11-29T08:32:27.139236+00:00",
+  "repository_commit": "3b329b2e9d6834ac9a044ad196cb3d879a5ff7a5",
   "applications": 1,
   "versions": 1,
   "total_downloads": 3,
+  "complete": true,
+  "pending": [],
   "assets": [
     {
       "package": "ru.r-moments.pocket-ipad",
