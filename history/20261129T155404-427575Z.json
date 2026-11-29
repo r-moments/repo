@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "source": "github-releases",
+  "collected_at": "2026-11-29T15:54:04.427575+00:00",
+  "repository_commit": "b491fb2517d1f2078f8d913b11b23917f75218ae",
+  "applications": 2,
+  "versions": 2,
+  "total_downloads": 9,
+  "complete": true,
+  "pending": [],
+  "assets": [
+    {
+      "package": "ru.r-moments.pocket-ipad",
+      "name": "Pocket - iPad",
+      "version": "3.76.34-3",
+      "tag": "ru.r-moments.pocket-ipad-3.76.34-3",
+      "asset_id": 807600621,
+      "sha256": "6b1b35454c6831bbbb8a4da0f3151f85b24d487d4cfc3c635de105355293d581",
+      "downloads": 8,
+      "download_url": "https://github.com/r-moments/repo/releases/download/ru.r-moments.pocket-ipad-3.76.34-3/ru.r-moments.pocket_3.76.34-3-ipad.deb"
+    },
+    {
+      "package": "ru.r-moments.uwalls",
+      "name": "UWalls",
+      "version": "2.0.1",
+      "tag": "ru.r-moments.uwalls-2.0.1",
+      "asset_id": 808775296,
+      "sha256": "7096c3c94f496836c87a333a209a6319252007fb43bddf99de6664004441bd83",
+      "downloads": 1,
+      "download_url": "https://github.com/r-moments/repo/releases/download/ru.r-moments.uwalls-2.0.1/ru.r-moments.uwalls_2.0.1-iphone.deb"
+    }
+  ]
+}
