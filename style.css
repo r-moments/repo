@@ -117,3 +117,6 @@ background:#fff;border-color:#ddd;
 .package small {
     display: block;
 }
+
+/* RM BRANDING 1.4.0 */
+.hero .logo{border:0;border-radius:0;background:transparent}

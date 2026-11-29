@@ -9,7 +9,7 @@ Codename: legacy
 Architectures: iphoneos-arm
 Components: main
 Description: Legacy iOS Applications and Tweaks
-Date: Sun, 29 Nov 2026 07:02:48 GMT
+Date: Sun, 29 Nov 2026 07:29:35 GMT
 MD5Sum:
  9a111147ca710984a2c8f15a9a5f9f9b 819 Packages
  d897bf4707a6b94acb2c1e10efe5dda9 457 Packages.gz
@@ -24,15 +24,15 @@ SHA256:
  b9299aeaa85547d010a396f07c42a18d2bbfe5175cd611d3e0b30cfbbe95f467 519 Packages.bz2
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCAAdFiEEytuLnSl1dnJAzGFYlZyqDvC7E48FAmsLzhkACgkQlZyqDvC7
-E4+w0wv9GdEWW98vgeKiTfzlHdhdgeYcaiht/YwtZsUK9TGO75EDUIn4ngBoW9NV
-QLd/gbZv3/IyQYEERWQwZjF8e/7xhpQp8ICfi9oPXq9YiEzlDrOYfK306oR7EcM5
-1e+6NiXf6MJz6GQapWKF6Go0FgRt3nAfS61uGqslsadx0zK7ae9HQTq0JRg+se2E
-tA9wYWLEX+AmJ/TZ924b45iRNLGr9nY6CI0DayyRN3Wm3RSWIq5cvUj+9Zfm4Amw
-I/Zv/OY+c0TvYM6YJGk+XX+N3cdqnKxYLsaen6aBK98q9sbJ+6R/Z60Nc5DJBFAp
-hsRcQGmVnMYq7Dv1ejHT+I/jxhJ7GofhxRRWBcpHpKodvnlDlCz/JwUuwayBVFGB
-Gr+tcfzYaarFKfjg8KXIaWvkjNtrCkrWN5X117dZtvx0tyRMt81bH9XBDP6hxxum
-Evb4buQ7lrd+QzMWzvIBgiMiBOEHJz9zG9M7rUELoIIcB+6n1AKXyo5vob79KCjY
-S2xo3Am4
-=5J8/
+iQGzBAEBCAAdFiEEytuLnSl1dnJAzGFYlZyqDvC7E48FAmsL1GYACgkQlZyqDvC7
+E49Vkwv/XBh9DKa90LTvIjXA764xXlLs5+uvE/sdypYILrrvPKJpndbD4TQ0HzoB
+oGSw6m2oGaMqznT0KJ0VLqsYQSgPjMc3KSFBBB4/drHh/N6ybCvjDxZMgAx9EjI+
+2HYVo92YuS8eymArVgljin3iD7XX3YElIx+/MvzVf49MQdR8RpWlnYVKaKuWB6+0
+7QcpQKDCE0PcJEdO1rULjeqhmldBSqrdktuEcukPQaQtUlQE3UhYJQ7QBM7rphwI
+ydDzEUaBlKY8ZOVBVU8y4ekZtVwX/bzEWggm3kKYorTkWsulKsG6hB9CBJI0t0nq
+hibdAixeuvP+CM8kcnmdKMnhc6AgoD/slE7x3XhlNdCVkRFKL/H2Trqx9tfdTTy0
+aS9gdovy/5SIhhnK7Co9Mb7JcRSgCWu7aynkUwuiAEVcuQzalsc3XpzTqrHnnY53
+xb2ej5B1f6RhZb1iEIf9XjB+X7n+9vTPVMGOlB+snxZ40X9NYH9YM2xkcr2u2Dvd
+o8TIURAq
+=8mUJ
 -----END PGP SIGNATURE-----
