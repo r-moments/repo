@@ -6,16 +6,16 @@ Codename: legacy
 Architectures: iphoneos-arm
 Components: main
 Description: Legacy iOS Applications and Tweaks
-Date: Sun, 29 Nov 2026 15:00:55 GMT
+Date: Sun, 29 Nov 2026 16:02:37 GMT
 MD5Sum:
- eb5306d86fd0047673bff916d2da8276 1577 Packages
- 5b62d5fbf3029475b40298e75e7e8f9c 713 Packages.gz
- c8e5ba762a1b0352456215f5880978fc 815 Packages.bz2
+ 19833fc6439abe3de73dea1093473030 2347 Packages
+ 6966e6e22ed2ccc3bfc745f08d56ab41 842 Packages.gz
+ 04162aa55c722a1fc7949f9ce070fc64 969 Packages.bz2
 SHA1:
- a2bc5ba9c09b0774e22f611185beda9c6889bc82 1577 Packages
- d3f0c40813c77ad259bac8d267b50693b513df70 713 Packages.gz
- 5b27c5dfeb3857bb1a13f060e0f7b7bfdc88731a 815 Packages.bz2
+ a908d2f7d1c420d08a80e44f0cc13e5845abf8ab 2347 Packages
+ fc59c4c90eae7707ab8e381f40315188ef59bfd0 842 Packages.gz
+ 925b0da53b00f50a04631cc4580d8700a752e1be 969 Packages.bz2
 SHA256:
- e9269f3a450ecf5836fb94482079eada1ddee23b12337a49a5f7639d6cc1a8ba 1577 Packages
- 14e32768146aaf8c767b7f5f0f6a8cbad94e2be348a1e3b8afe1427c8b2d7909 713 Packages.gz
- f571d2baf758b1a685166c1221226dca8f16ebda272596f0bde5aea9d0b8a43e 815 Packages.bz2
+ 603cf444136b1bb620e024579dd75d1925b15d43daeb1e3e972ac48743dadaa0 2347 Packages
+ 72197e30972baa6e9b35c90497acfe1cadee8bcaca9c797fda78ee1796ccdc13 842 Packages.gz
+ 19f35376cdc2c397af94e09974c976e0a2a11b85e8bb140931f689b42b0e6d63 969 Packages.bz2

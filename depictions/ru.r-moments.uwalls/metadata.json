@@ -1,7 +1,7 @@
 {
   "id": "ru.r-moments.uwalls",
   "name": "UWalls",
-  "version": "2.0.1",
+  "version": "2.0.2~beta6",
   "architecture": "iphoneos-arm",
   "size": "0.3 MiB",
   "device": "iPhone",
@@ -60,6 +60,12 @@
       "date": "29.11.2026",
       "ru": "Первый публичный выпуск UWalls 2.0.1. Поддержка ARMv7 и ARM64, четыре темы оформления в стиле iOS 6 и iOS 10, обновлённая иконка и экран запуска, адаптация обоев под разрешение экрана, избранное, случайные обои, сохранение изображений и встроенная диагностика подключения.",
       "en": "First public release of UWalls 2.0.1. ARMv7 and ARM64 support, four iOS 6 and iOS 10 interface themes, redesigned app icon and launch screen, automatic wallpaper resolution selection, favorites, random wallpapers, image saving and built-in connection diagnostics."
+    },
+    {
+      "version": "2.0.2~beta6",
+      "date": "29.11.2026",
+      "ru": "Улучшена загрузка миниатюр. Устранено исчезновение превью при прокрутке. Добавлено сохранение главного каталога и его фоновое обновление. Повышена устойчивость к задержкам сервера. Оперативный кэш 48 МБ, дисковый кэш 150 МБ. Качество изображений сохранено.",
+      "en": "Improved thumbnail loading. Fixed disappearing previews while scrolling. Added persistent main catalog storage and background refresh. Improved resilience to slow server responses. 48 MB memory cache and 150 MB disk cache. Image quality preserved."
     }
   ]
 }
