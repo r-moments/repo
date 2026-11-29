@@ -9,6 +9,8 @@
 <link rel="icon" href="Favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="statistics/main.css">
+<link rel="stylesheet" href="statistics/downloads.css">
 </head>
 <body>
 <div class="container">
@@ -54,13 +56,38 @@ data-en="Copy">Копировать</button>
 <h2 data-ru="Наши приложения"
 data-en="Our applications">Наши приложения</h2>
 
+<!-- RM MAIN STATISTICS 1.0.0 -->
+<div class="rm-stat-summary">
+    <div class="rm-stat-metrics">
+        <div class="rm-stat-metric">
+            <small data-ru="Приложений"
+                   data-en="Applications">Приложений</small>
+            <strong id="rm-stat-apps">&#8212;</strong>
+        </div>
+        <div class="rm-stat-metric">
+            <small data-ru="Скачиваний через GitHub"
+                   data-en="GitHub downloads">Скачиваний через GitHub</small>
+            <strong id="rm-stat-total">&#8212;</strong>
+        </div>
+    </div>
+
+    <a class="rm-stat-link"
+       href="statistics/index.html"
+       data-ru="Статистика скачиваний"
+       data-en="Download statistics">
+       Статистика скачиваний
+    </a>
+
+    <small id="rm-stat-status"></small>
+</div>
+
 <div id="packages"></div>
 <p style="text-align:center"><a href="https://github.com/r-moments/repo/releases" data-ru="Скачивания через GitHub Releases" data-en="Downloads via GitHub Releases">Скачивания через GitHub Releases</a></p>
 
 <footer>
 <p>© 2026 r.moments</p>
 <p>Designed &amp; Developed by r.moments</p>
-<p>Repository 1.4.0</p>
+<p>Repository 1.5.0</p>
 </footer>
 
 </div>
@@ -78,5 +105,7 @@ padding:12px 18px;border-radius:8px;text-decoration:none">
 Безопасность / Repository Security
 </a>
 </div>
+<script src="statistics/main.js"></script>
+<script src="statistics/downloads.js"></script>
 </body>
 </html>

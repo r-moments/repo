@@ -1,0 +1,75 @@
+/* Depiction Statistics Engine 1.0.0 */
+
+.rm-dep-stat {
+    margin:14px 0;
+    padding:16px;
+    border:1px solid rgba(128,128,128,.3);
+    border-radius:12px;
+}
+
+.rm-dep-stat h2 {
+    margin:0 0 14px;
+    font-size:18px;
+}
+
+.rm-dep-metrics {
+    overflow:hidden;
+    margin-bottom:12px;
+}
+
+.rm-dep-metric {
+    float:left;
+    width:48%;
+    margin:1%;
+    padding:12px 6px;
+    text-align:center;
+    border:1px solid rgba(128,128,128,.25);
+    border-radius:9px;
+    box-sizing:border-box;
+    -webkit-box-sizing:border-box;
+}
+
+.rm-dep-metric strong {
+    display:block;
+    font-size:28px;
+    margin-bottom:6px;
+}
+
+.rm-dep-metric small {
+    display:block;
+    font-size:12px;
+}
+
+#rm-dep-total {
+    color:#a52125;
+}
+
+.dark #rm-dep-total {
+    color:#ef777b;
+}
+
+.rm-dep-link {
+    display:block;
+    padding:12px 4px;
+    text-align:center;
+    text-decoration:none;
+    color:inherit;
+    border-top:1px solid rgba(128,128,128,.25);
+    font-weight:bold;
+}
+
+.rm-dep-status {
+    display:block;
+    text-align:center;
+    font-size:11px;
+    opacity:.7;
+    line-height:1.5;
+}
+
+.rm-dep-stat .rm-dep-note {
+    display:block;
+    text-align:center;
+    margin-top:10px;
+    font-size:11px;
+    opacity:.7;
+}

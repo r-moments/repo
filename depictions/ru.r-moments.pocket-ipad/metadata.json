@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "render_mode": "preserve-original",
+  "template_id": "pocket-ipad-1.0.1",
+  "id": "ru.r-moments.pocket-ipad",
+  "name": "Pocket",
+  "edition": "iPad Edition",
+  "version": "3.76.34-3",
+  "app_version": "3.76.34",
+  "architecture": "iphoneos-arm",
+  "display_architecture": "ARMv7",
+  "size": "34.4 MiB",
+  "device": "iPad 2",
+  "firmware": "6.1.3",
+  "developer": "r.moments",
+  "author": "r.moments",
+  "maintainer": "r.moments",
+  "subtitle_ru": "Карманный ридер",
+  "subtitle_en": "Your pocket news reader",
+  "description_ru": "Pocket — современное чтение новостей на классическом iPad. Нативный новостной ридер, созданный специально для iPad 2 с iOS 6.1.3.",
+  "description_en": "Pocket brings a modern news reading experience to the classic iPad 2 running iOS 6.1.3.",
+  "screenshots": [
+    {
+      "file": "../../screenshots/ru.r-moments.pocket-ipad/Pocket-iPad-06.jpg",
+      "thumb": "../../screenshots/ru.r-moments.pocket-ipad/Pocket-iPad-06-thumb.jpg",
+      "ru": "Новостная лента",
+      "en": "News feed",
+      "wide": false
+    },
+    {
+      "file": "../../screenshots/ru.r-moments.pocket-ipad/Pocket-iPad-05.jpg",
+      "thumb": "../../screenshots/ru.r-moments.pocket-ipad/Pocket-iPad-05-thumb.jpg",
+      "ru": "Светлая тема",
+      "en": "Light theme",
+      "wide": false
+    },
+    {
+      "file": "../../screenshots/ru.r-moments.pocket-ipad/Pocket-iPad-04.jpg",
+      "thumb": "../../screenshots/ru.r-moments.pocket-ipad/Pocket-iPad-04-thumb.jpg",
+      "ru": "Тёмная тема",
+      "en": "Dark theme",
+      "wide": false
+    },
+    {
+      "file": "../../screenshots/ru.r-moments.pocket-ipad/Pocket-iPad-07.jpg",
+      "thumb": "../../screenshots/ru.r-moments.pocket-ipad/Pocket-iPad-07-thumb.jpg",
+      "ru": "Новостные источники",
+      "en": "News sources",
+      "wide": false
+    },
+    {
+      "file": "../../screenshots/ru.r-moments.pocket-ipad/Pocket-iPad-03.jpg",
+      "thumb": "../../screenshots/ru.r-moments.pocket-ipad/Pocket-iPad-03-thumb.jpg",
+      "ru": "Настройки",
+      "en": "Settings",
+      "wide": false
+    },
+    {
+      "file": "../../screenshots/ru.r-moments.pocket-ipad/Pocket-iPad-02.jpg",
+      "thumb": "../../screenshots/ru.r-moments.pocket-ipad/Pocket-iPad-02-thumb.jpg",
+      "ru": "Альбомная лента",
+      "en": "Landscape feed",
+      "wide": true
+    },
+    {
+      "file": "../../screenshots/ru.r-moments.pocket-ipad/Pocket-iPad-01.jpg",
+      "thumb": "../../screenshots/ru.r-moments.pocket-ipad/Pocket-iPad-01-thumb.jpg",
+      "ru": "Альбомное чтение",
+      "en": "Landscape reading",
+      "wide": true
+    }
+  ],
+  "history": [
+    {
+      "version": "3.76.34-3",
+      "display_version": "3.76.34",
+      "date": "27.11.2026",
+      "ru": "Первый официальный выпуск в репозитории r.moments.",
+      "en": "Initial release in the r.moments repository."
+    }
+  ],
+  "original_html_sha256": "40f561d5431a0f40df3f4402dcf0fdd0458e7db05a11db27c11e5e4db9f5dad4",
+  "original_icon_sha256": "8615f6b16618622cb7d0e20919bbc171006fa63a2df5968aa0d2318375533ac3"
+}

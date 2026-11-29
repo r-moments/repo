@@ -1,0 +1,139 @@
+.stat-grid{
+    overflow:hidden;
+    margin:0 -5px 16px;
+}
+.stat-tile{
+    float:left;
+    width:48%;
+    margin:1%;
+    padding:18px 10px;
+    min-height:100px;
+    background:#191919;
+    border:1px solid #303030;
+    border-radius:12px;
+}
+.stat-tile strong{
+    display:block;
+    font-size:30px;
+    margin-top:10px;
+}
+.stat-tile small{
+    margin:0;
+}
+.stat-accent{
+    color:#ef777b;
+}
+.stat-panel{
+    background:#191919;
+    border:1px solid #303030;
+    border-radius:12px;
+    padding:16px;
+    margin-bottom:14px;
+}
+.stat-panel h2{
+    margin:0 0 15px;
+    font-size:19px;
+}
+.stat-periods{
+    text-align:center;
+    margin-bottom:14px;
+}
+.stat-periods button{
+    margin:2px;
+    min-width:48px;
+}
+.stat-periods button.active{
+    background:#a52125;
+    color:#fff;
+    border-color:#a52125;
+}
+#chart{
+    display:block;
+    width:100%;
+    height:auto;
+}
+.stat-row{
+    overflow:hidden;
+    padding:12px 0;
+    border-bottom:1px solid #333;
+}
+.stat-row:last-child{
+    border-bottom:0;
+}
+.stat-count{
+    float:right;
+    margin-left:12px;
+    font-size:20px;
+    font-weight:bold;
+}
+.stat-track{
+    clear:both;
+    height:5px;
+    margin-top:12px;
+    background:#333;
+    border-radius:3px;
+}
+.stat-fill{
+    height:5px;
+    background:#a52125;
+    border-radius:3px;
+}
+.light .stat-tile,
+.light .stat-panel{
+    background:#fff;
+    border-color:#ddd;
+}
+.light .stat-accent{
+    color:#a52125;
+}
+.light .stat-row{
+    border-color:#ddd;
+}
+.light .stat-track{
+    background:#e5e5e5;
+}
+.hero .logo{
+    border:0;
+    border-radius:0;
+    background:transparent;
+}
+@media(max-width:400px){
+    .container{padding:12px}
+    .stat-tile strong{font-size:26px}
+    .stat-panel{padding:12px}
+}
+
+/* Application Icon Engine 1.0.0 */
+
+.stat-app-icon {
+    float:left;
+    display:block;
+    width:48px;
+    height:48px;
+    margin:0 12px 8px 0;
+    border-radius:10px;
+    background:transparent;
+    border:0;
+}
+
+.stat-row strong {
+    display:block;
+    padding-top:3px;
+}
+
+.stat-row small {
+    display:block;
+    margin-top:5px;
+}
+
+.stat-track {
+    clear:both;
+}
+
+@media(max-width:400px) {
+    .stat-app-icon {
+        width:42px;
+        height:42px;
+        margin-right:10px;
+    }
+}

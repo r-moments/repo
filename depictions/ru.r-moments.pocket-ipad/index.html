@@ -299,6 +299,7 @@ body.dark .shot img {
  .shot img {height:200px}
 }
 </style>
+<link rel="stylesheet" href="../../statistics/depiction.css">
 </head>
 
 <body>
@@ -314,6 +315,56 @@ body.dark .shot img {
  </div>
 </div>
 
+<!-- RM DEPICTION STATISTICS 1.0.0 -->
+<div class="panel rm-dep-stat"
+     id="rm-dep-stat"
+     data-package="ru.r-moments.pocket-ipad"
+     data-version="3.76.34-3">
+
+    <h2 data-stat-ru="Статистика скачиваний"
+        data-stat-en="Download statistics">
+        Статистика скачиваний
+    </h2>
+
+    <div class="rm-dep-metrics">
+
+        <div class="rm-dep-metric">
+            <strong id="rm-dep-total">&#8212;</strong>
+            <small data-stat-ru="Все версии"
+                   data-stat-en="All versions">
+                Все версии
+            </small>
+        </div>
+
+        <div class="rm-dep-metric">
+            <strong id="rm-dep-version">&#8212;</strong>
+            <small data-stat-ru="Текущая версия"
+                   data-stat-en="Current version">
+                Текущая версия
+            </small>
+            <small id="rm-dep-version-label"></small>
+        </div>
+
+    </div>
+
+    <a class="rm-dep-link"
+       href="../../statistics/index.html"
+       data-stat-ru="Подробная статистика"
+       data-stat-en="Detailed statistics">
+        Подробная статистика
+    </a>
+
+    <small class="rm-dep-status"
+           id="rm-dep-status"></small>
+
+    <small class="rm-dep-note"
+           data-stat-ru="Скачивания через GitHub Releases"
+           data-stat-en="GitHub Releases downloads">
+        Скачивания через GitHub Releases
+    </small>
+
+</div>
+<!-- END RM DEPICTION STATISTICS -->
 <div class="panel">
  <div class="hero-table">
   <div class="hero-icon">
@@ -622,5 +673,6 @@ for(var j=0;j<packages.length;j++) {
 
 refresh();
 </script>
+<script src="../../statistics/depiction.js"></script>
 </body>
 </html>

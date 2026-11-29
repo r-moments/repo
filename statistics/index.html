@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statistics | r.moments</title>
+<link rel="icon" href="../Favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="statistics.css">
+</head>
+<body>
+<div class="container">
+
+<div class="toolbar">
+<strong>r.moments</strong>
+<div class="controls">
+<button onclick="switchLanguage()">RU / EN</button>
+<button onclick="switchTheme()" id="theme">&#9728;</button>
+</div>
+</div>
+
+<div class="hero">
+<img class="logo" src="../Logo.png" alt="r.moments">
+<h1 data-ru="Статистика" data-en="Statistics">Статистика</h1>
+<div class="subtitle">D O W N L O A D S</div>
+<p class="muted" id="updated">...</p>
+</div>
+
+<div class="stat-grid">
+<div class="stat-tile">
+<small data-ru="Всего скачиваний" data-en="Total downloads">Всего скачиваний</small>
+<strong id="total" class="stat-accent">&#8212;</strong>
+</div>
+<div class="stat-tile">
+<small data-ru="За 24 часа" data-en="Last 24 hours">За 24 часа</small>
+<strong id="day">&#8212;</strong>
+</div>
+<div class="stat-tile">
+<small data-ru="За 7 дней" data-en="Last 7 days">За 7 дней</small>
+<strong id="week">&#8212;</strong>
+</div>
+<div class="stat-tile">
+<small data-ru="За 30 дней" data-en="Last 30 days">За 30 дней</small>
+<strong id="month">&#8212;</strong>
+</div>
+</div>
+
+<div class="stat-panel">
+<h2 data-ru="Динамика скачиваний" data-en="Download history">Динамика скачиваний</h2>
+
+<div class="stat-periods">
+<button onclick="setPeriod(1)" id="p1">24h</button>
+<button onclick="setPeriod(7)" id="p7">7d</button>
+<button onclick="setPeriod(30)" id="p30">30d</button>
+<button onclick="setPeriod(0)" id="p0"
+data-ru="Всё" data-en="All">Всё</button>
+</div>
+
+<canvas id="chart" width="600" height="250"></canvas>
+<p id="chart-note" class="muted"></p>
+</div>
+
+<div class="stat-panel">
+<h2 data-ru="Популярные приложения" data-en="Popular applications">Популярные приложения</h2>
+<div id="ranking"></div>
+</div>
+
+<div class="stat-panel">
+<h2 data-ru="Статистика версий" data-en="Version statistics">Статистика версий</h2>
+<div id="versions"></div>
+</div>
+
+<p class="muted" data-ru="Учитываются скачивания через GitHub Releases. Прямые загрузки через Cydia и Melder не учитываются."
+data-en="Counts include GitHub Releases downloads only. Direct Cydia and Melder downloads are not included.">
+Учитываются скачивания через GitHub Releases.
+</p>
+
+<p class="muted" id="status"></p>
+
+<footer>
+<p>Statistics Web Engine 1.0.0</p>
+<p>Repository 1.5.0</p>
+<p>&copy; 2026 r.moments</p>
+</footer>
+
+</div>
+<script src="icons.js"></script>
+<script src="statistics.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+/* Download Link Integration Engine 1.0.0 */
+
+.rm-download-note {
+    display:block;
+    clear:both;
+    margin:7px 0 3px;
+    font-size:11px;
+    opacity:.7;
+    line-height:1.4;
+}

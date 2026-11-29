@@ -1,0 +1,83 @@
+/* Main Page Statistics Engine 1.0.0 */
+
+.rm-stat-summary {
+    margin:18px 0;
+    padding:14px;
+    border:1px solid #333;
+    border-radius:12px;
+    background:#191919;
+}
+
+.rm-stat-metrics {
+    overflow:hidden;
+    margin-bottom:12px;
+}
+
+.rm-stat-metric {
+    float:left;
+    width:48%;
+    margin:1%;
+    padding:12px 6px;
+    text-align:center;
+    border:1px solid #333;
+    border-radius:9px;
+    box-sizing:border-box;
+    -webkit-box-sizing:border-box;
+}
+
+.rm-stat-metric small {
+    display:block;
+    margin:0;
+}
+
+.rm-stat-metric strong {
+    display:block;
+    margin-top:8px;
+    font-size:28px;
+}
+
+#rm-stat-total {
+    color:#ef777b;
+}
+
+.rm-stat-link {
+    display:block;
+    text-align:center;
+    padding:12px;
+    border:1px solid #a52125;
+    border-radius:8px;
+    color:#ef777b;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+#rm-stat-status {
+    display:block;
+    text-align:center;
+    margin-top:10px;
+    font-size:11px;
+    opacity:.7;
+}
+
+.rm-app-downloads {
+    display:block;
+    clear:both;
+    margin:9px 0;
+    font-size:13px;
+    color:#ef777b;
+}
+
+.light .rm-stat-summary {
+    background:#fff;
+    border-color:#ddd;
+}
+
+.light .rm-stat-metric {
+    border-color:#ddd;
+}
+
+.light #rm-stat-total,
+.light .rm-stat-link,
+.light .rm-app-downloads {
+    color:#a52125;
+}
