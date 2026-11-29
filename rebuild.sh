@@ -1,6 +1,17 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
+# SECURE REBUILD GUARD 1.3.2
+if [ "${RMREPO_SECURE_STAGE:-0}" != "1" ]; then
+    echo "ERROR: Используйте rmrepo, пункт 13."
+    exit 1
+fi
+
+if [ -n "$(git remote)" ]; then
+    echo "ERROR: Требуется изолированная копия."
+    exit 1
+fi
+
 
 dpkg-scanpackages --multiversion debs /dev/null > Packages
 # UNIVERSAL DEPICTION INTEGRATION
