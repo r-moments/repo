@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="r.moments">
+<title>r.moments - Easy Connect</title>
+<link rel="icon" href="CydiaIcon.png">
+<link rel="stylesheet" href="style.css">
+<style>
+.ec-panel {
+    padding:18px;
+    margin:14px 0;
+    background:#191919;
+    border:1px solid #303030;
+    border-radius:12px;
+}
+.light .ec-panel {
+    background:#fff;
+    border-color:#ddd;
+}
+.ec-panel h2 {
+    margin:0 0 12px;
+    font-size:19px;
+}
+.ec-panel p {
+    line-height:1.6;
+}
+.ec-number {
+    display:inline-block;
+    background:#a52125;
+    color:#fff;
+    border-radius:20px;
+    width:28px;
+    height:28px;
+    line-height:28px;
+    text-align:center;
+    margin-right:6px;
+}
+.ec-button {
+    display:block;
+    padding:14px 10px;
+    margin:12px 0;
+    background:#a52125;
+    color:#fff;
+    text-decoration:none;
+    text-align:center;
+    font-weight:bold;
+    border-radius:9px;
+}
+.ec-secondary {
+    display:block;
+    padding:12px;
+    text-align:center;
+    border:1px solid #555;
+    border-radius:9px;
+    color:inherit;
+    text-decoration:none;
+    margin:10px 0;
+}
+.ec-link {
+    color:inherit;
+}
+.ec-note {
+    font-size:13px;
+    line-height:1.6;
+    color:#aaa;
+}
+.light .ec-note {
+    color:#666;
+}
+.ec-command {
+    display:block;
+    font-size:12px;
+    word-wrap:break-word;
+    padding:12px;
+    background:#111;
+    border-radius:6px;
+}
+.light .ec-command {
+    background:#eee;
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="toolbar">
+<strong>r.moments</strong>
+<div class="controls">
+<button onclick="toggleLanguage()">RU / EN</button>
+<button onclick="toggleTheme()" id="theme">&#9728;</button>
+</div>
+</div>
+
+<p><a class="ec-link" href="index.html"
+data-ru="&#8592; Назад в репозиторий"
+data-en="Back to repository">Назад в репозиторий</a></p>
+
+<div class="hero" style="padding:18px 0">
+<img class="logo" src="Logo.png" alt="r.moments">
+<h1>Easy Connect</h1>
+<p data-ru="Подключение репозитория к Cydia"
+data-en="Connect the repository to Cydia">
+Подключение репозитория к Cydia
+</p>
+<p class="ec-note"
+data-ru="Первоначальная настройка выполняется один раз."
+data-en="Initial setup is only required once.">
+Первоначальная настройка выполняется один раз.
+</p>
+</div>
+
+<div class="ec-panel">
+<h2>
+<span class="ec-number">1</span>
+<span data-ru="Установите ключ репозитория"
+data-en="Install the repository key">
+Установите ключ репозитория
+</span>
+</h2>
+
+<p data-ru="Keyring позволяет Cydia проверять подлинность репозитория и его обновлений."
+data-en="The keyring allows Cydia to authenticate the repository and its updates.">
+Keyring позволяет Cydia проверять подлинность репозитория и его обновлений.
+</p>
+
+<p class="ec-note"
+data-ru="Перед установкой проверьте отпечаток ключа через независимый доверенный источник."
+data-en="Before installation, verify the key fingerprint through an independent trusted source.">
+Перед установкой проверьте отпечаток ключа через независимый доверенный источник.
+</p>
+
+<a class="ec-link" href="security/index.html"
+data-ru="Проверка подлинности ключа"
+data-en="Verify key authenticity">
+Проверка подлинности ключа
+</a>
+
+<a class="ec-button"
+href="security/ru.r-moments.keyring_1.0.0_iphoneos-arm.deb"
+data-ru="Скачать Keyring — 1,7 КБ"
+data-en="Download Keyring — 1.7 KB">
+Скачать Keyring — 1,7 КБ
+</a>
+
+<p data-ru="Откройте скачанный DEB в Filza или iFile и установите его. Затем вернитесь на эту страницу."
+data-en="Open the downloaded DEB in Filza or iFile and install it. Then return to this page.">
+Откройте скачанный DEB в Filza или iFile и установите его. Затем вернитесь на эту страницу.
+</p>
+
+<p class="ec-note"
+data-ru="Ключ добавляется в глобальное доверие APT. Устанавливайте его только при доверии владельцу."
+data-en="The key is globally trusted by APT. Install it only if you trust its owner.">
+Ключ добавляется в глобальное доверие APT. Устанавливайте его только при доверии владельцу.
+</p>
+
+<a class="ec-secondary" href="#step2"
+data-ru="Keyring уже установлен — продолжить"
+data-en="Keyring already installed — continue">
+Keyring уже установлен — продолжить
+</a>
+</div>
+
+<div class="ec-panel" id="step2">
+<h2>
+<span class="ec-number">2</span>
+<span data-ru="Добавьте репозиторий"
+data-en="Add the repository">
+Добавьте репозиторий
+</span>
+</h2>
+
+<p data-ru="После установки Keyring откройте Cydia и подтвердите добавление источника."
+data-en="After installing the keyring, open Cydia and confirm the new source.">
+После установки Keyring откройте Cydia и подтвердите добавление источника.
+</p>
+
+<a class="ec-button"
+href="cydia://url/https://cydia.saurik.com/api/share#?source=https://r-moments.github.io/repo/"
+data-ru="Открыть Cydia"
+data-en="Open Cydia">
+Открыть Cydia
+</a>
+
+<div class="address">
+<input id="repoURL" readonly
+value="https://r-moments.github.io/repo/">
+<button onclick="copyURL()"
+data-ru="Копировать адрес"
+data-en="Copy address">Копировать адрес</button>
+</div>
+
+<p class="ec-note"
+data-ru="Если Cydia не открылась, скопируйте адрес и добавьте его вручную в разделе Источники."
+data-en="If Cydia does not open, copy the address and add it manually under Sources.">
+Если Cydia не открылась, скопируйте адрес и добавьте его вручную в разделе Источники.
+</p>
+</div>
+
+<div class="ec-panel">
+<h2 data-ru="Возникла ошибка NO_PUBKEY?"
+data-en="Getting a NO_PUBKEY error?">
+Возникла ошибка NO_PUBKEY?
+</h2>
+
+<p data-ru="На некоторых старых версиях APT после установки Keyring требуется дополнительный импорт проверенного ключа. Выполните в терминале устройства с правами root:"
+data-en="Some legacy APT versions require an additional import of the verified key. Run as root in the device terminal:">
+На некоторых старых версиях APT после установки Keyring требуется дополнительный импорт проверенного ключа. Выполните в терминале устройства с правами root:
+</p>
+
+<code class="ec-command">apt-key add /etc/apt/trusted.gpg.d/r-moments-repository.gpg</code>
+
+<p class="ec-note"
+data-ru="После импорта обновите источники Cydia. Удаление Keyring не удаляет ключ, импортированный вручную."
+data-en="Refresh Cydia sources after importing. Removing the keyring package does not remove a manually imported key.">
+После импорта обновите источники Cydia. Удаление Keyring не удаляет ключ, импортированный вручную.
+</p>
+</div>
+
+<div class="ec-panel">
+<h2 data-ru="Хотите просто скачать приложение?"
+data-en="Just want to download an app?">
+Хотите просто скачать приложение?
+</h2>
+
+<p data-ru="Для прямого скачивания DEB и установки через Filza или iFile Keyring не требуется."
+data-en="No keyring is required for direct DEB downloads and installation through Filza or iFile.">
+Для прямого скачивания DEB и установки через Filza или iFile Keyring не требуется.
+</p>
+
+<a class="ec-secondary" href="index.html"
+data-ru="Перейти к приложениям"
+data-en="Browse applications">
+Перейти к приложениям
+</a>
+</div>
+
+<footer>
+<p>Easy Connect 1.0.0</p>
+<p>r.moments Repository 1.3.3</p>
+<a class="ec-link" href="security/index.html"
+data-ru="Центр безопасности"
+data-en="Security Center">
+Центр безопасности
+</a>
+</footer>
+
+</div>
+
+<script>
+var lang = "ru";
+var theme = "dark";
+
+try {
+    lang = localStorage.getItem("rm-lang") || "ru";
+    theme = localStorage.getItem("rm-theme") || "dark";
+} catch(e) {}
+
+function save(key, value) {
+    try { localStorage.setItem(key, value); } catch(e) {}
+}
+
+function refresh() {
+    document.body.className =
+        theme === "light" ? "light" : "";
+
+    document.documentElement.lang = lang;
+
+    document.getElementById("theme").innerHTML =
+        theme === "light" ? "&#9790;" : "&#9728;";
+
+    var nodes = document.querySelectorAll("[data-ru]");
+
+    for (var i = 0; i < nodes.length; i++) {
+        nodes[i].textContent =
+            nodes[i].getAttribute("data-" + lang);
+    }
+}
+
+function toggleLanguage() {
+    lang = lang === "ru" ? "en" : "ru";
+    save("rm-lang", lang);
+    refresh();
+}
+
+function toggleTheme() {
+    theme = theme === "dark" ? "light" : "dark";
+    save("rm-theme", theme);
+    refresh();
+}
+
+function copyURL() {
+    var input = document.getElementById("repoURL");
+    input.focus();
+    input.select();
+
+    try {
+        input.setSelectionRange(0, input.value.length);
+    } catch(e) {}
+
+    var copied = false;
+
+    try {
+        copied = document.execCommand("copy");
+    } catch(e) {}
+
+    alert(copied ?
+        (lang === "ru" ? "Адрес скопирован" : "Address copied") :
+        (lang === "ru" ? "Скопируйте выделенный адрес" :
+        "Copy the selected address"));
+}
+
+refresh();
+</script>
+</body>
+</html>
