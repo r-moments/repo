@@ -39,13 +39,50 @@ function toggleLanguage() {
 
 function copyURL() {
     var input = document.getElementById("repoURL");
-    input.focus();
-    input.select();
-    var copied = false;
-    try { copied = document.execCommand("copy"); } catch(e) {}
-    alert(copied ?
-        (lang === "ru" ? "Адрес скопирован" : "Address copied") :
-        (lang === "ru" ? "Скопируйте выделенный адрес" : "Copy the selected address"));
+    if (!input) return;
+
+    var value = input.value;
+
+    function notify(success) {
+        alert(success ?
+            (lang === "ru" ?
+                "Ссылка скопирована в буфер обмена" :
+                "Link copied to clipboard") :
+            (lang === "ru" ?
+                "Нажмите и удерживайте адрес, затем выберите Копировать." :
+                "Touch and hold the address, then select Copy."));
+    }
+
+    function fallback() {
+        var copied = false;
+
+        try {
+            input.focus();
+            input.select();
+
+            if (input.setSelectionRange) {
+                input.setSelectionRange(0, value.length);
+            }
+
+            copied = document.execCommand("copy");
+        } catch(e) {}
+
+        notify(copied);
+    }
+
+    if (navigator.clipboard &&
+        typeof navigator.clipboard.writeText === "function") {
+        try {
+            navigator.clipboard.writeText(value).then(
+                function() { notify(true); },
+                function() { fallback(); }
+            );
+        } catch(e) {
+            fallback();
+        }
+    } else {
+        fallback();
+    }
 }
 
 
