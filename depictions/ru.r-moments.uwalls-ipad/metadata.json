@@ -1,7 +1,7 @@
 {
   "id": "ru.r-moments.uwalls-ipad",
   "name": "UWalls iPad",
-  "version": "2.0.3",
+  "version": "2.1.0",
   "architecture": "iphoneos-arm",
   "size": "1.9 MiB",
   "device": "iPad",
@@ -17,6 +17,12 @@
       "date": "30.11.2026",
       "ru": "Первый стабильный выпуск для iPad. Адаптивный интерфейс, четыре темы, оптимизация памяти и кэша, автоматическая пагинация, восстановление позиции при повороте экрана, улучшенная обработка сетевых ограничений, поддержка TLS 1.2/1.3, сохранение обоев для обеих ориентаций и облегчённая диагностика.",
       "en": "First stable iPad release. Adaptive interface, four themes, optimized memory and caching, automatic pagination, rotation position restoration, improved network rate-limit handling, TLS 1.2/1.3 support, wallpaper saving for both orientations and lightweight diagnostics."
+    },
+    {
+      "version": "2.1.0",
+      "date": "30.11.2026",
+      "ru": "UWalls iPad 2.1.0 — обновление производительности и интерфейса для iOS 6.1.3 (ARMv7). Ускорены локальные анимации, объединены операции предзагрузки, добавлена направленная предзагрузка миниатюр с резервом в обратном направлении. Сетевое декодирование миниатюр вынесено в отдельную очередь. Кэш недавно просмотренных миниатюр 24 МиБ и общий NSCache 8 МиБ на iPad 2; очистка при предупреждении о нехватке памяти, дисковый порог очистки 145 МиБ. Выравнивание логотипа и заголовков настроек по тексту кнопок во всех четырех темах. Защита очереди миниатюр при HTTP 429 с учетом Retry-After, пауза при транспортных ошибках, контролируемые повторы без немедленного перебора разрешений при сетевом сбое. Диагностика FPS, CPU, RAM и кэша. Качество, разрешение, декодирование и сохранение изображений не изменены; LIME и версия iPhone не изменены. Beta 5: 9 из 10 пользовательских проверок подтверждены, обратная прокрутка не подтверждена; средний показатель CADisplayLink 59,60 FPS по предыдущему аудиту, не прямой замер GPU. Изменения Beta 6 и стабильная сборка требуют финальной проверки на устройстве. Требуется jailbreak.",
+      "en": "UWalls iPad 2.1.0 — performance and interface update for iOS 6.1.3 (ARMv7). Faster local animations, coalesced prefetch work, directional thumbnail prefetch with reverse-direction coverage, and a separate network thumbnail decoding queue. On iPad 2, a 24 MiB recent-thumbnail cache and 8 MiB general NSCache, cleared on memory warnings; disk trim threshold 145 MiB. Logo and settings section headings aligned with row text across all four themes. Thumbnail queue HTTP 429 cooldown respecting Retry-After, transport-error cooldown, controlled retries without immediate resolution fallback on transport failure. FPS, CPU, RAM and cache diagnostics. Image quality, resolution, decoding and saving are unchanged; LIME and the iPhone edition are unchanged. Beta 5: 9 of 10 user checks confirmed, reverse scrolling unconfirmed; previous audit reported 59.60 average CADisplayLink FPS, not a direct GPU measurement. Beta 6 changes and the stable build still require final device validation. Jailbreak required."
     }
   ]
 }
