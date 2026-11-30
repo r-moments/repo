@@ -1,7 +1,7 @@
 {
   "id": "ru.r-moments.uwalls",
   "name": "UWalls",
-  "version": "2.0.2~beta6",
+  "version": "2.0.3",
   "architecture": "iphoneos-arm",
   "size": "0.3 MiB",
   "device": "iPhone",
@@ -66,6 +66,12 @@
       "date": "29.11.2026",
       "ru": "Улучшена загрузка миниатюр. Устранено исчезновение превью при прокрутке. Добавлено сохранение главного каталога и его фоновое обновление. Повышена устойчивость к задержкам сервера. Оперативный кэш 48 МБ, дисковый кэш 150 МБ. Качество изображений сохранено.",
       "en": "Improved thumbnail loading. Fixed disappearing previews while scrolling. Added persistent main catalog storage and background refresh. Improved resilience to slow server responses. 48 MB memory cache and 150 MB disk cache. Image quality preserved."
+    },
+    {
+      "version": "2.0.3",
+      "date": "30.11.2026",
+      "ru": "Стабильный релиз. Ускорена первоначальная загрузка обоев. Добавлены адаптивная загрузка каталогов и интеллектуальная предзагрузка следующих страниц во всех категориях. Устранено исчезновение миниатюр при прокрутке. Добавлено сохранение главного и случайных каталогов. Улучшено кэширование изображений: 48 МБ RAM и 150 МБ дискового кэша. Исправлена английская локализация. Удалён лишний индикатор при запуске. Добавлена проверка совместимости Haptic Feedback. Качество обоев сохранено.",
+      "en": "Stable release. Improved initial wallpaper loading. Added adaptive catalog requests and smart pagination across all categories. Fixed disappearing thumbnails while scrolling. Added persistent main and random catalogs. Improved image caching with 48 MB RAM and 150 MB disk cache. Fixed English localization. Removed the redundant startup indicator. Added Haptic Feedback compatibility checks. Original wallpaper quality preserved."
     }
   ]
 }

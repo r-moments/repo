@@ -60,3 +60,24 @@ Name: UWalls
 Depiction: https://r-moments.github.io/repo/depictions/ru.r-moments.uwalls/index.html
 Icon: https://r-moments.github.io/repo/depictions/ru.r-moments.uwalls/Icon.png
 
+Package: ru.r-moments.uwalls
+Version: 2.0.3
+Architecture: iphoneos-arm
+Maintainer: r.moments
+Installed-Size: 864
+Depends: firmware (>= 7.0)
+Conflicts: com.wallpaperscraft.iphone5s
+Replaces: com.wallpaperscraft.iphone5s
+Filename: debs/ru.r-moments.uwalls_2.0.3-iphone.deb
+Size: 330578
+MD5sum: 2210380ae8d70582fd533e085422c0e9
+SHA1: db5430145e55ffb41700041eb176fbd9c1b623fc
+SHA256: c245df2c425d33f1b82fb6a8815f398b8cb6aaeb63b1874cf36ad0167ccdcd92
+Section: Applications
+Priority: optional
+Description: UWalls - просмотр и скачивание обоев.
+Author: r.moments
+Name: UWalls
+Depiction: https://r-moments.github.io/repo/depictions/ru.r-moments.uwalls/index.html
+Icon: https://r-moments.github.io/repo/depictions/ru.r-moments.uwalls/Icon.png
+
