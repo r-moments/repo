@@ -319,7 +319,7 @@ body.dark .shot img {
 <div class="panel rm-dep-stat"
      id="rm-dep-stat"
      data-package="ru.r-moments.pocket-ipad"
-     data-version="3.76.34-3">
+     data-version="3.76.37">
 
     <h2 data-stat-ru="Статистика скачиваний"
         data-stat-en="Download statistics">
@@ -378,7 +378,7 @@ body.dark .shot img {
    <div class="version">
     <span class="ru">Версия</span>
     <span class="en">Version</span>
-    <span id="app-version">3.76.34</span>
+    <span id="app-version">3.76.37</span>
    </div>
   </div>
  </div>
@@ -398,7 +398,7 @@ body.dark .shot img {
   <td>
    <div class="metric-label ru">Размер</div>
    <div class="metric-label en">Size</div>
-   <div class="metric-value" id="hero-size">34.4 MiB</div>
+   <div class="metric-value" id="hero-size">36.4 MiB</div>
   </td>
  </tr>
  </table>
@@ -491,6 +491,17 @@ body.dark .shot img {
  <h2 class="ru">Что нового</h2>
  <h2 class="en">What's new</h2>
 
+ <span class="release-date">30.11.2026</span>
+ <strong>3.76.37</strong>
+
+ <p class="ru">
+ Финальная стабильная версия. Исправлено отображение превью новостей 4PDA. Добавлено автоматическое восстановление отсутствующих превью. Исправлено отображение фотографий WebP внутри статей. Улучшена обработка кэша изображений и подготовленных статей. Сохранена защита от дублирования фотографий. Повышена стабильность новостного ридера.
+ </p>
+ <p class="en">
+ Final stable release. Fixed missing 4PDA news thumbnails. Added automatic thumbnail recovery. Fixed WebP images inside articles. Improved image and prepared article caching. Preserved duplicate image protection. Improved news reader stability.
+ </p>
+
+
  <span class="release-date">27.11.2026</span>
  <strong>3.76.34</strong>
 
@@ -547,14 +558,14 @@ body.dark .shot img {
    <span class="ru">Версия пакета</span>
    <span class="en">Package version</span>
   </td>
-  <td id="package-version">3.76.34-3</td>
+  <td id="package-version">3.76.37</td>
  </tr>
  <tr>
   <td>
    <span class="ru">Размер загрузки</span>
    <span class="en">Download size</span>
   </td>
-  <td id="package-size">34.4 MiB</td>
+  <td id="package-size">36.4 MiB</td>
  </tr>
  </table>
 
@@ -568,7 +579,7 @@ body.dark .shot img {
 
 </main>
 
-<script src="../../catalog.js"></script>
+<script src="../../catalog-latest.js"></script>
 
 <script>
 var lang='ru';
@@ -650,7 +661,7 @@ for(var i=0;i<images.length;i++) {
 
 document.getElementById('gallery').innerHTML=html;
 
-var packages=window.RM_PACKAGES||[];
+var packages=window.RM_LATEST_PACKAGES||[];
 
 for(var j=0;j<packages.length;j++) {
  var p=packages[j];
@@ -659,7 +670,7 @@ for(var j=0;j<packages.length;j++) {
   if(p.Version) {
    document.getElementById('package-version').innerHTML=p.Version;
    document.getElementById('app-version').innerHTML=
-    String(p.Version).split('-')[0];
+    String(p.Version).replace(/^.*:/,'').replace(/-[^-]*$/,'');
   }
 
   if(p.Size && !isNaN(Number(p.Size))) {
@@ -673,6 +684,40 @@ for(var j=0;j<packages.length;j++) {
 
 refresh();
 </script>
+
+<!-- RM AUTO METADATA 1.1.2 -->
+<script src="../../catalog-latest.js"></script>
+<script>
+(function(){
+    var items = window.RM_LATEST_PACKAGES || [];
+    var packageID = "ru.r-moments.pocket-ipad";
+
+    function put(id, value) {
+        var node = document.getElementById(id);
+        if (node) node.textContent = value;
+    }
+
+    for (var i = 0; i < items.length; i++) {
+        var p = items[i];
+
+        if (p.Package !== packageID) continue;
+
+        var version = String(p.Version);
+        var appVersion = version.replace(/^[0-9]+:/, "");
+        appVersion = appVersion.replace(/-[^-]+$/, "");
+
+        var size =
+            (Number(p.Size) / 1048576).toFixed(1) + " MiB";
+
+        put("app-version", appVersion);
+        put("package-version", version);
+        put("hero-size", size);
+        put("package-size", size);
+        break;
+    }
+})();
+</script>
+
 <script src="../../statistics/depiction.js"></script>
 </body>
 </html>

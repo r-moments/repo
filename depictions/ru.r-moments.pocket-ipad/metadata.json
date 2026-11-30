@@ -5,11 +5,11 @@
   "id": "ru.r-moments.pocket-ipad",
   "name": "Pocket",
   "edition": "iPad Edition",
-  "version": "3.76.34-3",
-  "app_version": "3.76.34",
+  "version": "3.76.37",
+  "app_version": "3.76.37",
   "architecture": "iphoneos-arm",
   "display_architecture": "ARMv7",
-  "size": "34.4 MiB",
+  "size": "36.4 MiB",
   "device": "iPad 2",
   "firmware": "6.1.3",
   "developer": "r.moments",
@@ -77,6 +77,13 @@
       "date": "27.11.2026",
       "ru": "Первый официальный выпуск в репозитории r.moments.",
       "en": "Initial release in the r.moments repository."
+    },
+    {
+      "version": "3.76.37",
+      "date": "30.11.2026",
+      "ru": "Финальная стабильная версия. Исправлено отображение превью новостей 4PDA. Добавлено автоматическое восстановление отсутствующих превью. Исправлено отображение фотографий WebP внутри статей. Улучшена обработка кэша изображений и подготовленных статей. Сохранена защита от дублирования фотографий. Повышена стабильность новостного ридера.",
+      "en": "Final stable release. Fixed missing 4PDA news thumbnails. Added automatic thumbnail recovery. Fixed WebP images inside articles. Improved image and prepared article caching. Preserved duplicate image protection. Improved news reader stability.",
+      "display_version": "3.76.37"
     }
   ],
   "original_html_sha256": "40f561d5431a0f40df3f4402dcf0fdd0458e7db05a11db27c11e5e4db9f5dad4",
