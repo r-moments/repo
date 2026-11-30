@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UWalls iPad | r.moments</title>
+<style>
+* {
+ -webkit-box-sizing:border-box;
+ box-sizing:border-box;
+}
+body {
+ margin:0;
+ padding:14px;
+ background:#efeff4;
+ color:#202020;
+ font-family:Helvetica,Arial,sans-serif;
+ font-size:15px;
+ line-height:1.5;
+}
+main {
+ display:block;
+ max-width:900px;
+ margin:0 auto;
+}
+.panel {
+ background:#fff;
+ border:1px solid #dedee2;
+ border-radius:12px;
+ padding:18px;
+ margin-bottom:14px;
+}
+.toolbar {
+ display:table;
+ width:100%;
+ margin-bottom:14px;
+}
+.brand {
+ display:table-cell;
+ vertical-align:middle;
+ font-size:12px;
+ font-weight:bold;
+ color:#888;
+}
+.controls {
+ display:table-cell;
+ vertical-align:middle;
+ text-align:right;
+ white-space:nowrap;
+}
+button {
+ font-family:Helvetica,Arial,sans-serif;
+ font-size:14px;
+ color:#777;
+ background:#fff;
+ border:1px solid #d5d5d5;
+ border-radius:7px;
+ min-width:38px;
+ height:36px;
+ margin:2px;
+ padding:0 10px;
+ cursor:pointer;
+}
+button.active {
+ color:#fff;
+ background:#a52125;
+ border-color:#a52125;
+}
+.hero-table {
+ display:table;
+ width:100%;
+}
+.hero-icon {
+ display:table-cell;
+ width:100px;
+ vertical-align:middle;
+}
+.hero-icon img {
+ width:84px;
+ height:84px;
+ border-radius:18px;
+ display:block;
+}
+.hero-info {
+ display:table-cell;
+ vertical-align:middle;
+}
+h1 {
+ font-size:30px;
+ line-height:1.2;
+ margin:0 0 5px;
+}
+h2 {
+ font-size:19px;
+ margin:0 0 12px;
+}
+p {
+ margin:6px 0;
+}
+.muted {
+ color:#888;
+}
+.accent {
+ color:#a52125;
+}
+.version {
+ color:#a52125;
+ font-size:13px;
+ font-weight:bold;
+ margin-top:6px;
+}
+.metrics {
+ width:100%;
+ table-layout:fixed;
+ border-collapse:collapse;
+ margin-top:18px;
+ border-top:1px solid #e3e3e3;
+}
+.metrics td {
+ text-align:center;
+ padding:14px 3px 0;
+ vertical-align:top;
+}
+.metrics td+td {
+ border-left:1px solid #e3e3e3;
+}
+.metric-label {
+ color:#888;
+ font-size:11px;
+}
+.metric-value {
+ font-size:16px;
+ font-weight:bold;
+ margin-top:3px;
+}
+.features {
+ margin-top:15px;
+ font-size:0;
+}
+.feature {
+ display:inline-block;
+ width:50%;
+ padding:9px 5px;
+ vertical-align:top;
+ font-size:14px;
+}
+.feature-icon {
+ display:inline-block;
+ width:25px;
+ color:#a52125;
+ font-size:19px;
+ text-align:center;
+ vertical-align:middle;
+}
+.sources {
+ border-top:1px solid #e3e3e3;
+ padding-top:12px;
+ margin-top:10px;
+ font-size:13px;
+}
+.gallery {
+ overflow-x:auto;
+ overflow-y:hidden;
+ white-space:nowrap;
+ -webkit-overflow-scrolling:touch;
+ padding:4px 0 12px;
+}
+.shot {
+ display:inline-block;
+ vertical-align:top;
+ text-decoration:none;
+ color:inherit;
+ margin-right:12px;
+ width:180px;
+ white-space:normal;
+}
+.shot.wide {
+ width:320px;
+}
+.shot img {
+ display:block;
+ width:100%;
+ height:240px;
+ border:1px solid #ccc;
+ border-radius:7px;
+}
+.shot .caption {
+ display:block;
+ font-size:12px;
+ text-align:center;
+ padding-top:8px;
+}
+.gallery-buttons {
+ text-align:right;
+ margin-top:5px;
+}
+.gallery-buttons button {
+ color:#a52125;
+ font-size:20px;
+}
+.info {
+ width:100%;
+ border-collapse:collapse;
+}
+.info td {
+ padding:11px 2px;
+ border-bottom:1px solid #e3e3e3;
+}
+.info td:last-child {
+ text-align:right;
+}
+.info tr:last-child td {
+ border-bottom:0;
+}
+.release-date {
+ float:right;
+ color:#888;
+ font-size:12px;
+}
+.package-id {
+ font-size:11px;
+ color:#888;
+ word-wrap:break-word;
+ margin-top:12px;
+}
+footer {
+ text-align:center;
+ padding:12px;
+ color:#888;
+ font-size:12px;
+}
+a {
+ color:#a52125;
+}
+.en {
+ display:none !important;
+}
+body.english .ru {
+ display:none !important;
+}
+body.english .en {
+ display:block !important;
+}
+body.english span.en {
+ display:inline !important;
+}
+body.dark {
+ background:#151515;
+ color:#eee;
+}
+body.dark .panel {
+ background:#242424;
+ border-color:#393939;
+}
+body.dark button {
+ background:#303030;
+ color:#ccc;
+ border-color:#444;
+}
+body.dark button.active {
+ background:#a52125;
+ color:#fff;
+ border-color:#a52125;
+}
+body.dark .muted,
+body.dark .metric-label {
+ color:#aaa;
+}
+body.dark .metrics,
+body.dark .metrics td,
+body.dark .info td,
+body.dark .sources {
+ border-color:#404040;
+}
+body.dark .accent,
+body.dark .version,
+body.dark .feature-icon,
+body.dark a {
+ color:#ef777b;
+}
+body.dark .shot {
+ color:#eee;
+}
+body.dark .shot img {
+ border-color:#555;
+}
+@media(max-width:500px) {
+ body {padding:9px}
+ .panel {padding:14px}
+ .brand {font-size:10px}
+ .hero-icon {width:83px}
+ .hero-icon img {width:70px;height:70px}
+ h1 {font-size:26px}
+ .feature {font-size:12px}
+ .metric-value {font-size:14px}
+ .shot {width:150px}
+ .shot.wide {width:267px}
+ .shot img {height:200px}
+}
+</style>
+<link rel="stylesheet" href="../../statistics/depiction.css">
+</head>
+<body>
+<main>
+<div class="toolbar">
+<div class="brand">r.moments Repository</div>
+<div class="controls">
+<button id="ru-button" onclick="language('ru')">RU</button>
+<button id="en-button" onclick="language('en')">EN</button>
+<button id="light-button" onclick="theme(false)">&#9788;</button>
+<button id="dark-button" onclick="theme(true)">&#9790;</button>
+</div>
+</div>
+<!-- RM DEPICTION STATISTICS 1.0.0 -->
+<div class="panel rm-dep-stat"
+     id="rm-dep-stat"
+     data-package="ru.r-moments.uwalls-ipad"
+     data-version="2.0.3">
+
+    <h2 data-stat-ru="Статистика скачиваний"
+        data-stat-en="Download statistics">
+        Статистика скачиваний
+    </h2>
+
+    <div class="rm-dep-metrics">
+
+        <div class="rm-dep-metric">
+            <strong id="rm-dep-total">&#8212;</strong>
+            <small data-stat-ru="Все версии"
+                   data-stat-en="All versions">
+                Все версии
+            </small>
+        </div>
+
+        <div class="rm-dep-metric">
+            <strong id="rm-dep-version">&#8212;</strong>
+            <small data-stat-ru="Текущая версия"
+                   data-stat-en="Current version">
+                Текущая версия
+            </small>
+            <small id="rm-dep-version-label"></small>
+        </div>
+
+    </div>
+
+    <a class="rm-dep-link"
+       href="../../statistics/index.html"
+       data-stat-ru="Подробная статистика"
+       data-stat-en="Detailed statistics">
+        Подробная статистика
+    </a>
+
+    <small class="rm-dep-status"
+           id="rm-dep-status"></small>
+
+    <small class="rm-dep-note"
+           data-stat-ru="Скачивания через GitHub Releases"
+           data-stat-en="GitHub Releases downloads">
+        Скачивания через GitHub Releases
+    </small>
+
+</div>
+<!-- END RM DEPICTION STATISTICS -->
+<div class="panel">
+<div class="hero-table">
+<div class="hero-icon"><img src="Icon.png"></div>
+<div class="hero-info">
+<h1>UWalls iPad</h1>
+<div class="ru">Обои для классической iOS</div><div class="en">Wallpapers for legacy iOS</div>
+<div class="muted">r.moments</div>
+<div class="version" id="app-version">2.0.3</div>
+</div>
+</div>
+<table class="metrics"><tr>
+<td><span class="ru">Устройство</span><span class="en">Device</span>
+<div class="metric-value">iPad</div></td>
+<td>iOS<div class="metric-value">6.1.3</div></td>
+<td><span class="ru">Размер</span><span class="en">Size</span>
+<div class="metric-value" id="hero-size">1.9 MiB</div></td>
+</tr></table>
+</div>
+<div class="panel">
+<h2 class="ru">О приложении</h2><h2 class="en">About</h2>
+<p class="ru">UWalls — нативное приложение для поиска, просмотра и скачивания обоев на iPad с классической iOS. Каталог с категориями, случайные обои, автоматическая пагинация, избранное, полноэкранный просмотр, адаптивная сетка, четыре темы оформления в стиле iOS 6 и iOS 10, русский и английский языки. Поддерживаются вертикальная и горизонтальная ориентации, сохранение изображений 768x1024, 1024x768 и 1024x1024. Сетевой движок LIME обеспечивает поддержку современных HTTPS-соединений. Приложение адаптировано и протестировано на iPad 2 с iOS 6.1.3. Требуется jailbreak.</p><p class="en">UWalls is a native wallpaper discovery, browsing and downloading application for legacy iPad devices. Features include wallpaper categories, random wallpapers, automatic pagination, favorites, full-screen previews, adaptive grid layout, four iOS 6 and iOS 10 inspired themes, Russian and English localization. Supports portrait and landscape orientations and wallpaper resolutions of 768x1024, 1024x768 and 1024x1024. The LIME networking engine provides modern HTTPS connectivity. Adapted and tested on iPad 2 running iOS 6.1.3. Jailbreak required.</p>
+</div>
+<div class="panel">
+<h2 class="ru">Что нового</h2><h2 class="en">What&#x27;s new</h2><p><strong>2.0.3</strong> &middot; 30.11.2026</p><p class="ru">Первый стабильный выпуск для iPad. Адаптивный интерфейс, четыре темы, оптимизация памяти и кэша, автоматическая пагинация, восстановление позиции при повороте экрана, улучшенная обработка сетевых ограничений, поддержка TLS 1.2/1.3, сохранение обоев для обеих ориентаций и облегчённая диагностика.</p><p class="en">First stable iPad release. Adaptive interface, four themes, optimized memory and caching, automatic pagination, rotation position restoration, improved network rate-limit handling, TLS 1.2/1.3 support, wallpaper saving for both orientations and lightweight diagnostics.</p>
+</div>
+<div class="panel">
+<h2 class="ru">Информация</h2><h2 class="en">Information</h2>
+<table class="info"><tr><td><span class="ru">Разработчик</span><span class="en">Developer</span></td><td>r.moments</td></tr><tr><td><span class="ru">Автор</span><span class="en">Author</span></td><td>r.moments</td></tr><tr><td><span class="ru">Устройство</span><span class="en">Device</span></td><td>iPad</td></tr><tr><td><span class="ru">Прошивка</span><span class="en">Firmware</span></td><td>6.1.3</td></tr><tr><td><span class="ru">Архитектура</span><span class="en">Architecture</span></td><td>iphoneos-arm</td></tr><tr><td><span class="ru">Версия пакета</span><span class="en">Package version</span></td><td id="package-version">2.0.3</td></tr><tr><td><span class="ru">Размер загрузки</span><span class="en">Download size</span></td><td id="package-size">1.9 MiB</td></tr></table>
+<div class="package-id">ru.r-moments.uwalls-ipad</div>
+</div>
+<footer>r.moments Repository &middot; 2026</footer>
+</main>
+<script>
+var lang='ru',dark=false;
+
+try {
+ lang=localStorage.getItem('rm-depiction-lang')||'ru';
+ dark=localStorage.getItem('rm-depiction-dark')==='1';
+} catch(e) {}
+
+function refresh(){
+ document.body.className=
+  (lang==='en'?'english':'')+(dark?' dark':'');
+ document.documentElement.lang=lang;
+ document.getElementById('ru-button').className=
+  lang==='ru'?'active':'';
+ document.getElementById('en-button').className=
+  lang==='en'?'active':'';
+ document.getElementById('light-button').className=
+  dark?'':'active';
+ document.getElementById('dark-button').className=
+  dark?'active':'';
+ try {
+  localStorage.setItem('rm-depiction-lang',lang);
+  localStorage.setItem('rm-depiction-dark',dark?'1':'0');
+ } catch(e) {}
+}
+function language(v){lang=v;refresh();}
+function theme(v){dark=v;refresh();}
+function scrollGallery(v){
+ document.getElementById('gallery').scrollLeft+=v*220;
+}
+refresh();
+</script>
+
+<!-- RM AUTO METADATA 1.1.2 -->
+<script src="../../catalog-latest.js"></script>
+<script>
+(function(){
+    var items = window.RM_LATEST_PACKAGES || [];
+    var packageID = "ru.r-moments.uwalls-ipad";
+
+    function put(id, value) {
+        var node = document.getElementById(id);
+        if (node) node.textContent = value;
+    }
+
+    for (var i = 0; i < items.length; i++) {
+        var p = items[i];
+
+        if (p.Package !== packageID) continue;
+
+        var version = String(p.Version);
+        var appVersion = version.replace(/^[0-9]+:/, "");
+        appVersion = appVersion.replace(/-[^-]+$/, "");
+
+        var size =
+            (Number(p.Size) / 1048576).toFixed(1) + " MiB";
+
+        put("app-version", appVersion);
+        put("package-version", version);
+        put("hero-size", size);
+        put("package-size", size);
+        break;
+    }
+})();
+</script>
+
+<script src="../../statistics/depiction.js"></script>
+</body>
+</html>

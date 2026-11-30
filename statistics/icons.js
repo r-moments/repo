@@ -1,1 +1,1 @@
-window.RM_STAT_ICONS = {"ru.r-moments.pocket-ipad":"../depictions/ru.r-moments.pocket-ipad/Icon.png","ru.r-moments.ufc":"../depictions/ru.r-moments.ufc/Icon.png","ru.r-moments.uwalls":"../depictions/ru.r-moments.uwalls/Icon.png"};
+window.RM_STAT_ICONS = {"ru.r-moments.pocket-ipad":"../depictions/ru.r-moments.pocket-ipad/Icon.png","ru.r-moments.ufc":"../depictions/ru.r-moments.ufc/Icon.png","ru.r-moments.uwalls":"../depictions/ru.r-moments.uwalls/Icon.png","ru.r-moments.uwalls-ipad":"../depictions/ru.r-moments.uwalls-ipad/Icon.png"};
