@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UFC | r.moments</title>
+<style>
+* {
+ -webkit-box-sizing:border-box;
+ box-sizing:border-box;
+}
+body {
+ margin:0;
+ padding:14px;
+ background:#efeff4;
+ color:#202020;
+ font-family:Helvetica,Arial,sans-serif;
+ font-size:15px;
+ line-height:1.5;
+}
+main {
+ display:block;
+ max-width:900px;
+ margin:0 auto;
+}
+.panel {
+ background:#fff;
+ border:1px solid #dedee2;
+ border-radius:12px;
+ padding:18px;
+ margin-bottom:14px;
+}
+.toolbar {
+ display:table;
+ width:100%;
+ margin-bottom:14px;
+}
+.brand {
+ display:table-cell;
+ vertical-align:middle;
+ font-size:12px;
+ font-weight:bold;
+ color:#888;
+}
+.controls {
+ display:table-cell;
+ vertical-align:middle;
+ text-align:right;
+ white-space:nowrap;
+}
+button {
+ font-family:Helvetica,Arial,sans-serif;
+ font-size:14px;
+ color:#777;
+ background:#fff;
+ border:1px solid #d5d5d5;
+ border-radius:7px;
+ min-width:38px;
+ height:36px;
+ margin:2px;
+ padding:0 10px;
+ cursor:pointer;
+}
+button.active {
+ color:#fff;
+ background:#a52125;
+ border-color:#a52125;
+}
+.hero-table {
+ display:table;
+ width:100%;
+}
+.hero-icon {
+ display:table-cell;
+ width:100px;
+ vertical-align:middle;
+}
+.hero-icon img {
+ width:84px;
+ height:84px;
+ border-radius:18px;
+ display:block;
+}
+.hero-info {
+ display:table-cell;
+ vertical-align:middle;
+}
+h1 {
+ font-size:30px;
+ line-height:1.2;
+ margin:0 0 5px;
+}
+h2 {
+ font-size:19px;
+ margin:0 0 12px;
+}
+p {
+ margin:6px 0;
+}
+.muted {
+ color:#888;
+}
+.accent {
+ color:#a52125;
+}
+.version {
+ color:#a52125;
+ font-size:13px;
+ font-weight:bold;
+ margin-top:6px;
+}
+.metrics {
+ width:100%;
+ table-layout:fixed;
+ border-collapse:collapse;
+ margin-top:18px;
+ border-top:1px solid #e3e3e3;
+}
+.metrics td {
+ text-align:center;
+ padding:14px 3px 0;
+ vertical-align:top;
+}
+.metrics td+td {
+ border-left:1px solid #e3e3e3;
+}
+.metric-label {
+ color:#888;
+ font-size:11px;
+}
+.metric-value {
+ font-size:16px;
+ font-weight:bold;
+ margin-top:3px;
+}
+.features {
+ margin-top:15px;
+ font-size:0;
+}
+.feature {
+ display:inline-block;
+ width:50%;
+ padding:9px 5px;
+ vertical-align:top;
+ font-size:14px;
+}
+.feature-icon {
+ display:inline-block;
+ width:25px;
+ color:#a52125;
+ font-size:19px;
+ text-align:center;
+ vertical-align:middle;
+}
+.sources {
+ border-top:1px solid #e3e3e3;
+ padding-top:12px;
+ margin-top:10px;
+ font-size:13px;
+}
+.gallery {
+ overflow-x:auto;
+ overflow-y:hidden;
+ white-space:nowrap;
+ -webkit-overflow-scrolling:touch;
+ padding:4px 0 12px;
+}
+.shot {
+ display:inline-block;
+ vertical-align:top;
+ text-decoration:none;
+ color:inherit;
+ margin-right:12px;
+ width:180px;
+ white-space:normal;
+}
+.shot.wide {
+ width:320px;
+}
+.shot img {
+ display:block;
+ width:100%;
+ height:240px;
+ border:1px solid #ccc;
+ border-radius:7px;
+}
+.shot .caption {
+ display:block;
+ font-size:12px;
+ text-align:center;
+ padding-top:8px;
+}
+.gallery-buttons {
+ text-align:right;
+ margin-top:5px;
+}
+.gallery-buttons button {
+ color:#a52125;
+ font-size:20px;
+}
+.info {
+ width:100%;
+ border-collapse:collapse;
+}
+.info td {
+ padding:11px 2px;
+ border-bottom:1px solid #e3e3e3;
+}
+.info td:last-child {
+ text-align:right;
+}
+.info tr:last-child td {
+ border-bottom:0;
+}
+.release-date {
+ float:right;
+ color:#888;
+ font-size:12px;
+}
+.package-id {
+ font-size:11px;
+ color:#888;
+ word-wrap:break-word;
+ margin-top:12px;
+}
+footer {
+ text-align:center;
+ padding:12px;
+ color:#888;
+ font-size:12px;
+}
+a {
+ color:#a52125;
+}
+.en {
+ display:none !important;
+}
+body.english .ru {
+ display:none !important;
+}
+body.english .en {
+ display:block !important;
+}
+body.english span.en {
+ display:inline !important;
+}
+body.dark {
+ background:#151515;
+ color:#eee;
+}
+body.dark .panel {
+ background:#242424;
+ border-color:#393939;
+}
+body.dark button {
+ background:#303030;
+ color:#ccc;
+ border-color:#444;
+}
+body.dark button.active {
+ background:#a52125;
+ color:#fff;
+ border-color:#a52125;
+}
+body.dark .muted,
+body.dark .metric-label {
+ color:#aaa;
+}
+body.dark .metrics,
+body.dark .metrics td,
+body.dark .info td,
+body.dark .sources {
+ border-color:#404040;
+}
+body.dark .accent,
+body.dark .version,
+body.dark .feature-icon,
+body.dark a {
+ color:#ef777b;
+}
+body.dark .shot {
+ color:#eee;
+}
+body.dark .shot img {
+ border-color:#555;
+}
+@media(max-width:500px) {
+ body {padding:9px}
+ .panel {padding:14px}
+ .brand {font-size:10px}
+ .hero-icon {width:83px}
+ .hero-icon img {width:70px;height:70px}
+ h1 {font-size:26px}
+ .feature {font-size:12px}
+ .metric-value {font-size:14px}
+ .shot {width:150px}
+ .shot.wide {width:267px}
+ .shot img {height:200px}
+}
+</style>
+<link rel="stylesheet" href="../../statistics/depiction.css">
+</head>
+<body>
+<main>
+<div class="toolbar">
+<div class="brand">r.moments Repository</div>
+<div class="controls">
+<button id="ru-button" onclick="language('ru')">RU</button>
+<button id="en-button" onclick="language('en')">EN</button>
+<button id="light-button" onclick="theme(false)">&#9788;</button>
+<button id="dark-button" onclick="theme(true)">&#9790;</button>
+</div>
+</div>
+<!-- RM DEPICTION STATISTICS 1.0.0 -->
+<div class="panel rm-dep-stat"
+     id="rm-dep-stat"
+     data-package="ru.r-moments.ufc"
+     data-version="4.2.6">
+
+    <h2 data-stat-ru="Статистика скачиваний"
+        data-stat-en="Download statistics">
+        Статистика скачиваний
+    </h2>
+
+    <div class="rm-dep-metrics">
+
+        <div class="rm-dep-metric">
+            <strong id="rm-dep-total">&#8212;</strong>
+            <small data-stat-ru="Все версии"
+                   data-stat-en="All versions">
+                Все версии
+            </small>
+        </div>
+
+        <div class="rm-dep-metric">
+            <strong id="rm-dep-version">&#8212;</strong>
+            <small data-stat-ru="Текущая версия"
+                   data-stat-en="Current version">
+                Текущая версия
+            </small>
+            <small id="rm-dep-version-label"></small>
+        </div>
+
+    </div>
+
+    <a class="rm-dep-link"
+       href="../../statistics/index.html"
+       data-stat-ru="Подробная статистика"
+       data-stat-en="Detailed statistics">
+        Подробная статистика
+    </a>
+
+    <small class="rm-dep-status"
+           id="rm-dep-status"></small>
+
+    <small class="rm-dep-note"
+           data-stat-ru="Скачивания через GitHub Releases"
+           data-stat-en="GitHub Releases downloads">
+        Скачивания через GitHub Releases
+    </small>
+
+</div>
+<!-- END RM DEPICTION STATISTICS -->
+<div class="panel">
+<div class="hero-table">
+<div class="hero-icon"><img src="Icon.png"></div>
+<div class="hero-info">
+<h1>UFC</h1>
+<div class="ru">Турниры UFC для классических версий iOS</div><div class="en">UFC events for classic iOS</div>
+<div class="muted">r.moments</div>
+<div class="version" id="app-version">4.2.6</div>
+</div>
+</div>
+<table class="metrics"><tr>
+<td><span class="ru">Устройство</span><span class="en">Device</span>
+<div class="metric-value">iPhone</div></td>
+<td>iOS<div class="metric-value">iOS 7–10</div></td>
+<td><span class="ru">Размер</span><span class="en">Size</span>
+<div class="metric-value" id="hero-size">3.0 MiB</div></td>
+</tr></table>
+</div>
+<div class="panel">
+<h2 class="ru">О приложении</h2><h2 class="en">About</h2>
+<p class="ru">Неофициальное нативное приложение для просмотра турниров UFC. Расписание, обратный отсчёт, карточки бойцов, фотографии, статистика и результаты поединков. Русский и английский языки, светлая и тёмная темы, управление кэшем изображений. Сетевой движок LIME. Целевая совместимость: iOS 7–10, ARMv7 и ARM64. Проверено на iPhone 5s с iOS 10.3.3.</p><p class="en">Unofficial native app for UFC events. Browse schedules, countdowns, fight cards, fighter photos, records and results. Russian and English, light and dark themes, image cache management and LIME networking. Target compatibility: iOS 7–10, ARMv7 and ARM64. Tested on iPhone 5s running iOS 10.3.3.</p>
+</div>
+<div class="panel">
+<h2 class="ru">Скриншоты</h2><h2 class="en">Screenshots</h2>
+<div class="gallery" id="gallery"><a class="shot" href="Screenshot-01.png"><img style="height:240px;width:auto;max-width:320px" src="Screenshot-01-thumb.jpg"><div class="ru">Предстоящие турниры — тёмная тема</div><div class="en">Upcoming events — dark theme</div></a><a class="shot" href="Screenshot-02.png"><img style="height:240px;width:auto;max-width:320px" src="Screenshot-02-thumb.jpg"><div class="ru">Предстоящие турниры — светлая тема</div><div class="en">Upcoming events — light theme</div></a><a class="shot" href="Screenshot-03.png"><img style="height:240px;width:auto;max-width:320px" src="Screenshot-03-thumb.jpg"><div class="ru">Прошедшие турниры</div><div class="en">Past events</div></a><a class="shot" href="Screenshot-04.png"><img style="height:240px;width:auto;max-width:320px" src="Screenshot-04-thumb.jpg"><div class="ru">Главный поединок</div><div class="en">Main event</div></a><a class="shot" href="Screenshot-05.png"><img style="height:240px;width:auto;max-width:320px" src="Screenshot-05-thumb.jpg"><div class="ru">Результаты — светлая тема</div><div class="en">Results — light theme</div></a><a class="shot" href="Screenshot-06.png"><img style="height:240px;width:auto;max-width:320px" src="Screenshot-06-thumb.jpg"><div class="ru">Результаты — тёмная тема</div><div class="en">Results — dark theme</div></a><a class="shot" href="Screenshot-07.png"><img style="height:240px;width:auto;max-width:320px" src="Screenshot-07-thumb.jpg"><div class="ru">Карточки бойцов</div><div class="en">Fight cards</div></a><a class="shot" href="Screenshot-08.png"><img style="height:240px;width:auto;max-width:320px" src="Screenshot-08-thumb.jpg"><div class="ru">Весовые категории</div><div class="en">Weight classes</div></a><a class="shot" href="Screenshot-09.png"><img style="height:240px;width:auto;max-width:320px" src="Screenshot-09-thumb.jpg"><div class="ru">Результаты поединков</div><div class="en">Fight results</div></a><a class="shot" href="Screenshot-10.png"><img style="height:240px;width:auto;max-width:320px" src="Screenshot-10-thumb.jpg"><div class="ru">Меню турниров</div><div class="en">Event menu</div></a><a class="shot" href="Screenshot-11.png"><img style="height:240px;width:auto;max-width:320px" src="Screenshot-11-thumb.jpg"><div class="ru">Настройки — светлая тема</div><div class="en">Settings — light theme</div></a><a class="shot" href="Screenshot-12.png"><img style="height:240px;width:auto;max-width:320px" src="Screenshot-12-thumb.jpg"><div class="ru">Настройки — тёмная тема</div><div class="en">Settings — dark theme</div></a></div>
+<div class="gallery-buttons">
+<button onclick="scrollGallery(-1)">&#8249;</button>
+<button onclick="scrollGallery(1)">&#8250;</button>
+</div>
+</div>
+<div class="panel">
+<h2 class="ru">Что нового</h2><h2 class="en">What&#x27;s new</h2><p><strong>4.2.6</strong> &middot; 30.11.2026</p><p class="ru">Первый публичный выпуск. Поддержка ARMv7 и ARM64, компактные фиксированные отступы, отображение побед и ничьих, уведомление о respring после обновления.</p><p class="en">First public release. ARMv7 and ARM64 support, compact fixed spacing, win and draw labels, and a respring prompt after updates.</p>
+</div>
+<div class="panel">
+<h2 class="ru">Информация</h2><h2 class="en">Information</h2>
+<table class="info"><tr><td><span class="ru">Разработчик</span><span class="en">Developer</span></td><td>r.moments</td></tr><tr><td><span class="ru">Автор</span><span class="en">Author</span></td><td>r.moments</td></tr><tr><td><span class="ru">Устройство</span><span class="en">Device</span></td><td>iPhone</td></tr><tr><td><span class="ru">Прошивка</span><span class="en">Firmware</span></td><td>iOS 7–10</td></tr><tr><td><span class="ru">Архитектура</span><span class="en">Architecture</span></td><td>iphoneos-arm</td></tr><tr><td><span class="ru">Версия пакета</span><span class="en">Package version</span></td><td id="package-version">4.2.6</td></tr><tr><td><span class="ru">Размер загрузки</span><span class="en">Download size</span></td><td id="package-size">3.0 MiB</td></tr></table>
+<div class="package-id">ru.r-moments.ufc</div>
+</div>
+<footer>r.moments Repository &middot; 2026</footer>
+</main>
+<script>
+var lang='ru',dark=false;
+
+try {
+ lang=localStorage.getItem('rm-depiction-lang')||'ru';
+ dark=localStorage.getItem('rm-depiction-dark')==='1';
+} catch(e) {}
+
+function refresh(){
+ document.body.className=
+  (lang==='en'?'english':'')+(dark?' dark':'');
+ document.documentElement.lang=lang;
+ document.getElementById('ru-button').className=
+  lang==='ru'?'active':'';
+ document.getElementById('en-button').className=
+  lang==='en'?'active':'';
+ document.getElementById('light-button').className=
+  dark?'':'active';
+ document.getElementById('dark-button').className=
+  dark?'active':'';
+ try {
+  localStorage.setItem('rm-depiction-lang',lang);
+  localStorage.setItem('rm-depiction-dark',dark?'1':'0');
+ } catch(e) {}
+}
+function language(v){lang=v;refresh();}
+function theme(v){dark=v;refresh();}
+function scrollGallery(v){
+ document.getElementById('gallery').scrollLeft+=v*220;
+}
+refresh();
+</script>
+
+<!-- RM AUTO METADATA 1.1.2 -->
+<script src="../../catalog-latest.js"></script>
+<script>
+(function(){
+    var items = window.RM_LATEST_PACKAGES || [];
+    var packageID = "ru.r-moments.ufc";
+
+    function put(id, value) {
+        var node = document.getElementById(id);
+        if (node) node.textContent = value;
+    }
+
+    for (var i = 0; i < items.length; i++) {
+        var p = items[i];
+
+        if (p.Package !== packageID) continue;
+
+        var version = String(p.Version);
+        var appVersion = version.replace(/^[0-9]+:/, "");
+        appVersion = appVersion.replace(/-[^-]+$/, "");
+
+        var size =
+            (Number(p.Size) / 1048576).toFixed(1) + " MiB";
+
+        put("app-version", appVersion);
+        put("package-version", version);
+        put("hero-size", size);
+        put("package-size", size);
+        break;
+    }
+})();
+</script>
+
+<script src="../../statistics/depiction.js"></script>
+</body>
+</html>

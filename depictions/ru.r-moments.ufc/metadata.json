@@ -1,0 +1,95 @@
+{
+  "id": "ru.r-moments.ufc",
+  "name": "UFC",
+  "version": "4.2.6",
+  "architecture": "iphoneos-arm",
+  "size": "3.0 MiB",
+  "device": "iPhone",
+  "firmware": "iOS 7–10",
+  "subtitle_ru": "Турниры UFC для классических версий iOS",
+  "subtitle_en": "UFC events for classic iOS",
+  "description_ru": "Неофициальное нативное приложение для просмотра турниров UFC. Расписание, обратный отсчёт, карточки бойцов, фотографии, статистика и результаты поединков. Русский и английский языки, светлая и тёмная темы, управление кэшем изображений. Сетевой движок LIME. Целевая совместимость: iOS 7–10, ARMv7 и ARM64. Проверено на iPhone 5s с iOS 10.3.3.",
+  "description_en": "Unofficial native app for UFC events. Browse schedules, countdowns, fight cards, fighter photos, records and results. Russian and English, light and dark themes, image cache management and LIME networking. Target compatibility: iOS 7–10, ARMv7 and ARM64. Tested on iPhone 5s running iOS 10.3.3.",
+  "screenshots": [
+    {
+      "file": "Screenshot-01.png",
+      "thumb": "Screenshot-01-thumb.jpg",
+      "ru": "Предстоящие турниры — тёмная тема",
+      "en": "Upcoming events — dark theme"
+    },
+    {
+      "file": "Screenshot-02.png",
+      "thumb": "Screenshot-02-thumb.jpg",
+      "ru": "Предстоящие турниры — светлая тема",
+      "en": "Upcoming events — light theme"
+    },
+    {
+      "file": "Screenshot-03.png",
+      "thumb": "Screenshot-03-thumb.jpg",
+      "ru": "Прошедшие турниры",
+      "en": "Past events"
+    },
+    {
+      "file": "Screenshot-04.png",
+      "thumb": "Screenshot-04-thumb.jpg",
+      "ru": "Главный поединок",
+      "en": "Main event"
+    },
+    {
+      "file": "Screenshot-05.png",
+      "thumb": "Screenshot-05-thumb.jpg",
+      "ru": "Результаты — светлая тема",
+      "en": "Results — light theme"
+    },
+    {
+      "file": "Screenshot-06.png",
+      "thumb": "Screenshot-06-thumb.jpg",
+      "ru": "Результаты — тёмная тема",
+      "en": "Results — dark theme"
+    },
+    {
+      "file": "Screenshot-07.png",
+      "thumb": "Screenshot-07-thumb.jpg",
+      "ru": "Карточки бойцов",
+      "en": "Fight cards"
+    },
+    {
+      "file": "Screenshot-08.png",
+      "thumb": "Screenshot-08-thumb.jpg",
+      "ru": "Весовые категории",
+      "en": "Weight classes"
+    },
+    {
+      "file": "Screenshot-09.png",
+      "thumb": "Screenshot-09-thumb.jpg",
+      "ru": "Результаты поединков",
+      "en": "Fight results"
+    },
+    {
+      "file": "Screenshot-10.png",
+      "thumb": "Screenshot-10-thumb.jpg",
+      "ru": "Меню турниров",
+      "en": "Event menu"
+    },
+    {
+      "file": "Screenshot-11.png",
+      "thumb": "Screenshot-11-thumb.jpg",
+      "ru": "Настройки — светлая тема",
+      "en": "Settings — light theme"
+    },
+    {
+      "file": "Screenshot-12.png",
+      "thumb": "Screenshot-12-thumb.jpg",
+      "ru": "Настройки — тёмная тема",
+      "en": "Settings — dark theme"
+    }
+  ],
+  "history": [
+    {
+      "version": "4.2.6",
+      "date": "30.11.2026",
+      "ru": "Первый публичный выпуск. Поддержка ARMv7 и ARM64, компактные фиксированные отступы, отображение побед и ничьих, уведомление о respring после обновления.",
+      "en": "First public release. ARMv7 and ARM64 support, compact fixed spacing, win and draw labels, and a respring prompt after updates."
+    }
+  ]
+}

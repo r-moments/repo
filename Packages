@@ -38,6 +38,24 @@ Name: Pocket - iPad
 Depiction: https://r-moments.github.io/repo/depictions/ru.r-moments.pocket-ipad/index.html
 Icon: https://r-moments.github.io/repo/depictions/ru.r-moments.pocket-ipad/Icon.png
 
+Package: ru.r-moments.ufc
+Version: 4.2.6
+Architecture: iphoneos-arm
+Maintainer: r.moments
+Installed-Size: 9072
+Depends: firmware (>= 7.0), firmware (<< 11.0)
+Filename: debs/ru.r-moments.ufc_4.2.6-iphone.deb
+Size: 3100564
+MD5sum: a62018994b3333af144c520e803d50ac
+SHA1: 93940df2ccb810690e7fbe7f5433a82f922ad8e9
+SHA256: 957e12e078f0483628f97ec36a4ef306845d6b59a5e23386373a26349a63941a
+Section: Applications
+Description: UFC - турниры
+Author: r.moments
+Name: UFC
+Depiction: https://r-moments.github.io/repo/depictions/ru.r-moments.ufc/index.html
+Icon: https://r-moments.github.io/repo/depictions/ru.r-moments.ufc/Icon.png
+
 Package: ru.r-moments.uwalls
 Version: 2.0.1
 Architecture: iphoneos-arm
