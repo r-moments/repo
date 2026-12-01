@@ -5,20 +5,20 @@
   "id": "ru.r-moments.pocket-ipad",
   "name": "Pocket",
   "edition": "iPad Edition",
-  "version": "3.76.37",
-  "app_version": "3.76.37",
+  "version": "3.76.39",
+  "app_version": "3.76.39",
   "architecture": "iphoneos-arm",
   "display_architecture": "ARMv7",
   "size": "36.4 MiB",
-  "device": "iPad 2",
+  "device": "iPad 2 / 3 / 4 / mini 1",
   "firmware": "6.1.3",
   "developer": "r.moments",
   "author": "r.moments",
   "maintainer": "r.moments",
   "subtitle_ru": "Карманный ридер",
   "subtitle_en": "Your pocket news reader",
-  "description_ru": "Pocket — современное чтение новостей на классическом iPad. Нативный новостной ридер, созданный специально для iPad 2 с iOS 6.1.3.",
-  "description_en": "Pocket brings a modern news reading experience to the classic iPad 2 running iOS 6.1.3.",
+  "description_ru": "Pocket — нативный новостной ридер для iPad 2, iPad 3, iPad 4 и iPad mini 1 с iOS 6.1.3.",
+  "description_en": "Pocket is a native news reader for iPad 2, iPad 3, iPad 4 and iPad mini 1 running iOS 6.1.3.",
   "screenshots": [
     {
       "file": "../../screenshots/ru.r-moments.pocket-ipad/Pocket-iPad-06.jpg",
@@ -84,6 +84,13 @@
       "ru": "Финальная стабильная версия. Исправлено отображение превью новостей 4PDA. Добавлено автоматическое восстановление отсутствующих превью. Исправлено отображение фотографий WebP внутри статей. Улучшена обработка кэша изображений и подготовленных статей. Сохранена защита от дублирования фотографий. Повышена стабильность новостного ридера.",
       "en": "Final stable release. Fixed missing 4PDA news thumbnails. Added automatic thumbnail recovery. Fixed WebP images inside articles. Improved image and prepared article caching. Preserved duplicate image protection. Improved news reader stability.",
       "display_version": "3.76.37"
+    },
+    {
+      "version": "3.76.39",
+      "date": "01.12.2026",
+      "ru": "Исправлена регистрация приложения после установки через Cydia, iFile и SSH/dpkg. Добавлено обновление кэша приложений от пользователя mobile. Поддержка iPad 2, iPad 3, iPad 4 и iPad mini 1 с iOS 6.1.3. Сетевой движок и интерфейс без изменений.",
+      "en": "Fixed application registration after Cydia, iFile and SSH/dpkg installation. Refreshes application cache as mobile. Supports iPad 2, iPad 3, iPad 4 and iPad mini 1 on iOS 6.1.3. Network engine and interface unchanged.",
+      "display_version": "3.76.39"
     }
   ],
   "original_html_sha256": "40f561d5431a0f40df3f4402dcf0fdd0458e7db05a11db27c11e5e4db9f5dad4",

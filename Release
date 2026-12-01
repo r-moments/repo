@@ -6,16 +6,16 @@ Codename: legacy
 Architectures: iphoneos-arm
 Components: main
 Description: Legacy iOS Applications and Tweaks
-Date: Mon, 30 Nov 2026 16:35:51 GMT
+Date: Tue, 01 Dec 2026 12:20:12 GMT
 MD5Sum:
- 0158bf37a64bfc5be70562502524b623 5948 Packages
- 3bb060e1f5cdc41b08754b37fa0e4475 1484 Packages.gz
- dd7517833844d2144245450b40ffd983 1619 Packages.bz2
+ 3a6c3ad4f7af8b04324eac0695fd85a3 6787 Packages
+ cc668bb5b096af4dceb92a27e9eeecd3 1624 Packages.gz
+ 89198c0d702cc06feb9a3348e0b9b59f 1794 Packages.bz2
 SHA1:
- 72c72b5a16bdf3ee8c7569a95a9e497d9894b224 5948 Packages
- 9dda8e859e04db258b989e1697392449ea31c62b 1484 Packages.gz
- f2b995a8016e649f94707284024dbf1b4c1010b6 1619 Packages.bz2
+ 9839c985e488c4c62afbc8c475d6ae83fdfb39af 6787 Packages
+ d5c1b2403ff4dcbce898c7f20d408e471081b487 1624 Packages.gz
+ 8f0b4e516dc3b3938692741a125f7e7a0d5da8a2 1794 Packages.bz2
 SHA256:
- 3b67ef521eb4a30528c15c9299f706581f84aaf7c33cd78b100f245f88f22202 5948 Packages
- 01b6b1ecd9125bf08bd9b30c8a67b333d54aeeb06707dc6609fbd45e40e62888 1484 Packages.gz
- 3c6c4344cefb62c0041ee44ca677dc44a6283571ecca6fa6dcbaeba58ece48e6 1619 Packages.bz2
+ 8f1e4523dddd549bcd8967f9880a6bedad3507003574aa1f264c7e19c43aa1b7 6787 Packages
+ fecadd22e707a4fe84fc16936f44eb267a63e181346b3d24ad43d4fe378707e9 1624 Packages.gz
+ cb6c8dcaafc06b5999e53972241bffde59404d095e771cc24ff8fbf9e95c42a7 1794 Packages.bz2
